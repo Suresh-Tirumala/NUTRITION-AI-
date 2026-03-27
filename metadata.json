@@ -1,0 +1,7 @@
+{
+  "name": "durga",
+  "description": "A comprehensive AI-powered nutrition assistant for personalized meal planning, dynamic food analysis, and virtual coaching.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
